@@ -1,0 +1,563 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>MyPortfolio</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p>HELLO, WELCOME TO MY WEBSITE</p>
+        <h1>I'm Your Name</h1>
+        <h3>Student | Web Development Learner</h3>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am a student at Rungta International Skills University.
+        I am interested in technology, programming and web development.
+        I enjoy learning new skills and creating useful websites.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="item">
+        <h3>Undergraduate Course</h3>
+        <p>Rungta International Skills University</p>
+        <p>Currently Pursuing</p>
+    </div>
+    <div class="item">
+        <h3>Class 12</h3>
+        <p>Enter Your School Name</p>
+        <p>Completed</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Communication</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+    <p>College: Rungta International Skills University</p>
+    <p>Location: Bhilai, Chhattisgarh</p>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
+
+
+style.css
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #202b40;
+    line-height: 1.7;
+}
+
+nav {
+    background: #111827;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: white;
+    color: #1d4ed8;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.item {
+    padding: 15px;
+    margin: 12px 0;
+    background: #eff6ff;
+    border-radius: 8px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #111827;
+    color: white;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        margin: 20px;
+        padding: 22px;
+    }
+}
+Practical 1 – HTML Fundamentals
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Profile</title>
+</head>
+<body>
+
+    <h1>Your Name</h1>
+
+    <h2>Personal Introduction</h2>
+
+    <p>
+        Hello! I am a student of Rungta International Skills University.
+        I am interested in computers, technology and web development.
+        I enjoy learning new things and improving my skills.
+    </p>
+
+    <h2>Educational Qualifications</h2>
+
+    <ol>
+        <li>Class 10 - Completed</li>
+        <li>Class 12 - Completed</li>
+        <li>Undergraduate - Currently Pursuing</li>
+    </ol>
+
+    <h2>My Hobbies</h2>
+
+    <ul>
+        <li>Learning Programming</li>
+        <li>Playing Games</li>
+    </ul>
+
+    <!-- This is my personal profile webpage -->
+
+</body>
+</html>
+
+
+Practical 2 – HTML5 Web Page Development
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>College Tech Fest 2026</h1>
+
+    <p>Register now to participate in our exciting college event!</p>
+
+    <form>
+
+        <label for="name">Participant Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}" required>
+
+        <label>Gender:</label>
+
+        <div class="option">
+            <input type="radio" name="gender" value="Male" required>
+            Male
+            <input type="radio" name="gender" value="Female">
+            Female
+        </div>
+
+        <label for="event">Select Event:</label>
+
+        <select id="event" name="event" required>
+            <option value="">Choose an event</option>
+            <option>Coding Competition</option>
+            <option>Web Designing</option>
+            <option>Quiz Competition</option>
+        </select>
+
+        <div class="option">
+            <input type="checkbox" required>
+            I accept the terms and conditions.
+        </div>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</div>
+
+</body>
+</html>
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e0f2fe;
+    padding: 30px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #1d4ed8;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    box-sizing: border-box;
+}
+
+.option {
+    margin-top: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-top: 20px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+Practical 3 – CSS Fundamentals
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="student-card">
+
+        <img src="https://placehold.co/150x150/2563eb/ffffff?text=Student"
+             alt="Student photograph">
+
+        <h1>Your Name</h1>
+
+        <h3>Student Information</h3>
+
+        <p><strong>Course:</strong> Undergraduate</p>
+        <p><strong>College:</strong> Rungta International Skills University</p>
+        <p><strong>Location:</strong> Bhilai, Chhattisgarh</p>
+        <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+
+    </div>
+
+</body>
+</html>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #dbeafe;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.student-card {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #2563eb;
+    text-align: center;
+    box-shadow: 0 8px 20px #00000020;
+    transition: 0.3s;
+}
+
+.student-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px #00000030;
+}
+
+.student-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+}
+
+.student-card h1 {
+    color: #1d4ed8;
+}
+
+.student-card p {
+    text-align: left;
+    line-height: 1.5;
+}
+
+@media(max-width: 480px) {
+    .student-card {
+        width: 100%;
+        padding: 20px;
+    }
+}
+Practical 4 – JavaScript Fundamentals
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+    <h1>Simple Calculator</h1>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+
+    <input type="number" id="num2" placeholder="Enter second number">
+
+    <div class="buttons">
+        <button onclick="add()">Addition (+)</button>
+        <button onclick="subtract()">Subtraction (-)</button>
+        <button onclick="multiply()">Multiplication (*)</button>
+        <button onclick="divide()">Division (/)</button>
+    </div>
+
+    <h2 id="result">Result: 0</h2>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+body {
+    background: #eff6ff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.calculator {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 8px 25px #00000020;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+#result {
+    color: #1d4ed8;
+}
+
+function getNumbers() {
+    let a = parseFloat(document.getElementById("num1").value);
+    let b = parseFloat(document.getElementById("num2").value);
+
+    if (
+        document.getElementById("num1").value === "" ||
+        document.getElementById("num2").value === "" ||
+        !Number.isFinite(a) ||
+        !Number.isFinite(b)
+    ) {
+        alert("Please enter both valid numbers.");
+        return null;
+    }
+
+    return [a, b];
+}
+
+function showResult(value) {
+    document.getElementById("result").innerHTML =
+        "Result: " + value;
+}
+
+function add() {
+    let n = getNumbers();
+    if (n !== null) showResult(n[0] + n[1]);
+}
+
+function subtract() {
+    let n = getNumbers();
+    if (n !== null) showResult(n[0] - n[1]);
+}
+
+function multiply() {
+    let n = getNumbers();
+    if (n !== null) showResult(n[0] * n[1]);
+}
+
+function divide() {
+    let n = getNumbers();
+
+    if (n === null) return;
+
+    if (n[1] === 0) {
+        alert("Cannot divide by zero!");
+        return;
+    }
+
+    showResult(n[0] / n[1]);
+}
+Practical 5 – Web Hosting and Deployment
+<link rel="stylesheet" href="style.css">
